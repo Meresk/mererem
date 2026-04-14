@@ -4,11 +4,13 @@ import "os"
 
 type Config struct {
 	BotToken string
+	DBPath   string
 }
 
 func LoadConfig() Config {
 	cfg := Config{
 		BotToken: getEnv("BOT_TOKEN", "tg_bot_token"),
+		DBPath:   getEnv("DB_PATH", "./data/app.db"),
 	}
 
 	return cfg
