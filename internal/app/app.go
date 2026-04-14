@@ -12,4 +12,8 @@ func Run(cfg Config) {
 		log.Fatal(err)
 	}
 
+	log.Printf("authorized on account %s", bot.Self.UserName)
+
+	u := tgbotapi.NewUpdate(0)
+	u.Timeout = 60
 }
